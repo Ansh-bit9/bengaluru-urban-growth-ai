@@ -1,0 +1,6 @@
+
+numpy
+matplotlib
+rasterio
+scipy
+scikit-image
