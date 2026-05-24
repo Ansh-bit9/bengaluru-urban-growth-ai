@@ -1,4 +1,3 @@
-
 # Bengaluru Urban Growth Prediction using AI
 
 A remote sensing and AI-based urban expansion analysis project for Bengaluru using Sentinel-2 imagery, NDVI/NDBI analysis, and AI prediction.
@@ -43,6 +42,7 @@ python scripts/ndvi_professional.py
 python scripts/urban_growth_prediction.py
 
 ## AI Prediction
+
 Observed:
 - 2016 → 31.4%
 - 2020 → 38.7%
